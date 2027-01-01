@@ -118,7 +118,7 @@ def main() -> None:
         add_channels(tls_command, channel)
         run(tls_command, PACKAGE_BUILD_TIMEOUT_SECONDS)
         tls_package = one_package(
-            tls_output, "mojo-tls-0.3.4-*.conda", "mojo-tls 0.3.4"
+            tls_output, "mojo-tls-0.3.5-*.conda", "mojo-tls 0.3.5"
         )
         shutil.copy2(tls_package, channel_subdir / tls_package.name)
         index_channel(channel)
@@ -141,7 +141,7 @@ def main() -> None:
         run(build_command, PACKAGE_BUILD_TIMEOUT_SECONDS)
 
         package = one_package(
-            output, "mojo-http2-0.2.10-*.conda", "mojo-http2 0.2.10"
+            output, "mojo-http2-0.2.11-*.conda", "mojo-http2 0.2.11"
         )
 
         test_command = [
