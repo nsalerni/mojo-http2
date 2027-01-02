@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.2.11 - 2027-01-01
+
 - A request or response `content-length` is one decimal length for the
   whole message (RFC 9110 §8.6, RFC 9113 §8.1.1). Two values that parse as
   different integers are a stream `PROTOCOL_ERROR`, including a trailer
